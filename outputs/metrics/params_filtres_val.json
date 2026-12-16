@@ -1,0 +1,56 @@
+{
+  "10": {
+    "Gaussien": {
+      "param": "sigma=0.5",
+      "psnr_val": 30.52
+    },
+    "Médian": {
+      "param": "taille=3",
+      "psnr_val": 28.6
+    },
+    "Bilatéral": {
+      "param": "couleur=25, espace=3",
+      "psnr_val": 31.35
+    },
+    "NLM": {
+      "param": "h=10",
+      "psnr_val": 31.99
+    }
+  },
+  "25": {
+    "Gaussien": {
+      "param": "sigma=1.0",
+      "psnr_val": 26.26
+    },
+    "Médian": {
+      "param": "taille=5",
+      "psnr_val": 24.99
+    },
+    "Bilatéral": {
+      "param": "couleur=50, espace=3",
+      "psnr_val": 26.64
+    },
+    "NLM": {
+      "param": "h=20",
+      "psnr_val": 26.83
+    }
+  },
+  "50": {
+    "Gaussien": {
+      "param": "sigma=1.6",
+      "psnr_val": 23.63
+    },
+    "Médian": {
+      "param": "taille=7",
+      "psnr_val": 22.87
+    },
+    "Bilatéral": {
+      "param": "couleur=100, espace=3",
+      "psnr_val": 23.11
+    },
+    "NLM": {
+      "param": "h=40",
+      "psnr_val": 23.8
+    }
+  }
+}
