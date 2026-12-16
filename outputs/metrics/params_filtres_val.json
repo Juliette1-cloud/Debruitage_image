@@ -9,8 +9,8 @@
       "psnr_val": 28.6
     },
     "Bilatéral": {
-      "param": "couleur=25, espace=3",
-      "psnr_val": 31.35
+      "param": "couleur=25, espace=1",
+      "psnr_val": 32.06
     },
     "NLM": {
       "param": "h=10",
@@ -27,8 +27,8 @@
       "psnr_val": 24.99
     },
     "Bilatéral": {
-      "param": "couleur=50, espace=3",
-      "psnr_val": 26.64
+      "param": "couleur=75, espace=2",
+      "psnr_val": 26.79
     },
     "NLM": {
       "param": "h=20",
@@ -45,8 +45,8 @@
       "psnr_val": 22.87
     },
     "Bilatéral": {
-      "param": "couleur=100, espace=3",
-      "psnr_val": 23.11
+      "param": "couleur=200, espace=2",
+      "psnr_val": 23.78
     },
     "NLM": {
       "param": "h=40",
