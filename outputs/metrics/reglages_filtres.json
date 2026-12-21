@@ -1,0 +1,26 @@
+{
+  "10": {
+    "Gaussien": "sigma=0.5",
+    "Médian": "taille=3",
+    "Bilatéral": "couleur=25, espace=1",
+    "NLM": "h=10"
+  },
+  "25": {
+    "Gaussien": "sigma=1.0",
+    "Médian": "taille=5",
+    "Bilatéral": "couleur=75, espace=2",
+    "NLM": "h=20"
+  },
+  "50": {
+    "Gaussien": "sigma=1.6",
+    "Médian": "taille=7",
+    "Bilatéral": "couleur=200, espace=2",
+    "NLM": "h=40"
+  },
+  "sp": {
+    "Gaussien": "sigma=1.5",
+    "Médian": "taille=3",
+    "Bilatéral": "couleur=200, espace=2",
+    "NLM": "h=40"
+  }
+}
