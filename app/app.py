@@ -96,6 +96,20 @@ with gr.Blocks(title="Débruitage d'images") as demo:
         sortie_res = gr.Image(label="Réseau")
     texte_res = gr.Markdown()
     tableau_res = gr.Dataframe(headers=["Méthode", "PSNR (dB)", "SSIM", "Temps (ms)"], interactive=False)
+    EXEMPLES = RACINE / "app" / "exemples"
+    gr.Examples(
+        examples=[
+            [str(EXEMPLES / "camera.png"), "Gaussien", 25, 10],
+            [str(EXEMPLES / "coffee.png"), "Gaussien", 25, 10],
+            [str(EXEMPLES / "chelsea.png"), "Gaussien", 25, 10],
+            [str(EXEMPLES / "astronaut.png"), "Gaussien", 75, 10],
+            [str(EXEMPLES / "camera.png"), "Poivre et sel", 25, 10],
+        ],
+        inputs=[entree, type_bruit, sigma, densite],
+        outputs=[sortie_orig, sortie_bruit, sortie_cl, sortie_res, texte_res, tableau_res],
+        fn=traiter, run_on_click=True, cache_examples=False,
+        label="Exemples (un clic lance le traitement)",
+    )
     bouton.click(traiter, [entree, type_bruit, sigma, densite],
                  [sortie_orig, sortie_bruit, sortie_cl, sortie_res, texte_res, tableau_res])
 
