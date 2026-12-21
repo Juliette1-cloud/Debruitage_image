@@ -1,0 +1,22 @@
+donnees:
+  jeu: BSD500 (decoupage officiel 200 / 100 / 200 images)
+  taille_patch: 64
+  niveaux_de_gris: true
+  patches_par_image: {train: 50, val: 20, test: 20}
+  test_utilise: un patch sur deux (2000 patches)
+bruit:
+  sigmas_entrainement: [10, 25, 50]
+  sigmas_test_non_vus: [35, 75]
+  poivre_sel_densite: 0.10
+modele:
+  architecture: AutoencodeurSkip
+  residuel: true
+  canaux_de_base: 32
+entrainement:
+  epochs: 20
+  batch_size: 64
+  optimiseur: Adam
+  lr: 0.001
+  perte: MSE
+  graine: 0
+  

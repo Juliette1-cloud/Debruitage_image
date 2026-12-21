@@ -1,0 +1,8 @@
+# torch==2.16.0+cpu : installer avec  pip install torch --index-url https://download.pytorch.org/whl/cpu
+numpy==2.5.5
+opencv-python==5.1.0.95
+scikit-image==0.26.0
+gradio==6.34.0
+pandas==3.1.2
+matplotlib==3.11.2
+ipykernel==7.4.0
